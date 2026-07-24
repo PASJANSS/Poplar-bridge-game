@@ -3,4 +3,4 @@
 # Credits
 Graphics: Amelia Skurska\
 Programming and game design: Kacper Wojtkielewicz\
-Dialogues: Adam Wyszkowski\
+Dialogues: Adam Wyszkowski
